@@ -1,0 +1,21 @@
+name: Discord Assist
+version: "1.0.0"
+slug: discord_assist
+description: Chat with your Home Assistant conversation agent (Claude, OpenAI, local LLM, ...) from Discord
+url: https://github.com/radenkovic/ha-discord-assist
+arch:
+  - aarch64
+  - amd64
+init: false
+startup: application
+boot: auto
+homeassistant_api: true
+options:
+  discord_bot_token: ""
+  agent_id: ""
+  allowed_users: []
+schema:
+  discord_bot_token: password
+  agent_id: str?
+  allowed_users:
+    - str
