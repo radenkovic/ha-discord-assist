@@ -1,5 +1,6 @@
-ARG BUILD_FROM
-FROM $BUILD_FROM
+ARG BUILD_ARCH=aarch64
+ARG BUILD_FROM=ghcr.io/home-assistant/${BUILD_ARCH}-base:latest
+FROM ${BUILD_FROM}
 
 COPY requirements.txt /app/requirements.txt
 RUN apk add --no-cache python3 py3-pip \
